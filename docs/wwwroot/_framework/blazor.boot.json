@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "BlazorSandbox",
   "resources": {
-    "hash": "sha256-EH91xZVdUZCaUF8LiKLTglO5jC/HUSl+ihrK+5T+qnQ=",
+    "hash": "sha256-nM4gL8W76941RKrcQkHeeS1PiZQ9yvqac0vbBpMHy/Y=",
     "fingerprinting": {
       "Microsoft.AspNetCore.Components.tcgtl59okq.wasm": "Microsoft.AspNetCore.Components.wasm",
       "Microsoft.AspNetCore.Components.Web.j3qko22j2r.wasm": "Microsoft.AspNetCore.Components.Web.wasm",
@@ -36,7 +36,7 @@
       "System.Text.Json.ow6gza7n8y.wasm": "System.Text.Json.wasm",
       "System.Text.RegularExpressions.m4mjlckxsz.wasm": "System.Text.RegularExpressions.wasm",
       "System.Private.CoreLib.lembyjam0i.wasm": "System.Private.CoreLib.wasm",
-      "BlazorSandbox.jsay2m3wx7.wasm": "BlazorSandbox.wasm",
+      "BlazorSandbox.476dj0n5ni.wasm": "BlazorSandbox.wasm",
       "dotnet.native.ry0enmuv25.js": "dotnet.native.js",
       "dotnet.native.mdhm8kz1ky.wasm": "dotnet.native.wasm",
       "dotnet.js": "dotnet.js",
@@ -95,7 +95,7 @@
       "System.Text.Encodings.Web.x0wv3ar2v7.wasm": "sha256-4S6MFB6XVfQZbKy596OyZq5O2OnibBsJszArnvmB7u4=",
       "System.Text.Json.ow6gza7n8y.wasm": "sha256-+CEIVZb4Wuos7V/oa32z20er2XWRnH1k1MiKbB6wIpM=",
       "System.Text.RegularExpressions.m4mjlckxsz.wasm": "sha256-OqRMNow6C77OrPTXAtayqVXhcOySXE0wFk9ePaEW2v4=",
-      "BlazorSandbox.jsay2m3wx7.wasm": "sha256-3Qqo0U3IeyCOjZ50RbSMOVuKttxlpLRsWP8oRurxZRo="
+      "BlazorSandbox.476dj0n5ni.wasm": "sha256-YPwO98s4A4uR/nbeECfOltdLjaoIl9uChtx698PxscU="
     }
   },
   "cacheBootResources": true,
